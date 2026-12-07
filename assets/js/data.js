@@ -40,7 +40,7 @@ window.NOI_DATA = {
       when: '12/12/2026 ore 17.00',
       formUrl: 'https://docs.google.com/forms/d/1rbVcdIoztOeSdq5u8d4VZqS4FRRLk_dZ7_H9yIt5lMI/viewform',
       formLabel: 'Auguri di Natale - 2026',
-      poster: 'assets/img/locandine/invernali/doc-in-direzione-ostinata-e-contraria.jpg',
+      //poster: 'assets/img/locandine/invernali/doc-in-direzione-ostinata-e-contraria.jpg',
     },
     {
       id: 'fuoriclasse-2026', season: 'invernali', year: 2026, status: 'open',
